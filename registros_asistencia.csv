@@ -1,0 +1,11 @@
+fecha_hora,accion,resultado,id,nombre,confidence,mensaje
+2025-10-19 09:36:58,CLEAR,OK,,,,Base de datos borrada completamente
+2025-10-19 09:38:15,ENROLL,OK,1,Pedro Martinez,,Huella enrolada exitosamente
+2025-10-19 09:39:47,MARCAR,FAIL,,,,Error
+2025-10-19 09:39:53,MARCAR,FAIL,,,,Error
+2025-10-19 09:40:01,MARCAR,OK,1,Pedro Martinez,272,Asistencia marcada
+2025-10-19 09:41:59,ENROLL,OK,1,Richar Alvarenga,,Huella enrolada exitosamente
+2025-10-19 09:42:46,MARCAR,OK,1,Richar Alvarenga,351,Asistencia marcada
+2025-10-19 09:51:58,ENROLL,OK,2,Pedro Martinez,,Huella enrolada exitosamente
+2025-10-19 09:52:29,MARCAR,OK,2,Pedro Martinez,313,Asistencia marcada
+2025-10-19 09:52:37,MARCAR,OK,1,Richar Alvarenga,295,Asistencia marcada

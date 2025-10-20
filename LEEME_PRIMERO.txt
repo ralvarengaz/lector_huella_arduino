@@ -1,0 +1,62 @@
+╔══════════════════════════════════════════════════════════════╗
+║  SISTEMA DE CONTROL DE ASISTENCIA POR HUELLA DIGITAL        ║
+║  Versión 3.0.0                                           ║
+║  Usuario: ralvarengaz                                           ║
+╚══════════════════════════════════════════════════════════════╝
+
+⚡ INICIO RÁPIDO
+═══════════════════════════════════════════════════════════════
+
+1️⃣  CARGAR FIRMWARE AL ARDUINO:
+   • Abrir Arduino IDE
+   • Instalar librería: "Adafruit Fingerprint Sensor Library"
+   • Abrir: firmware/asistencia_huella_optimizado.ino
+   • Conectar Arduino UNO por USB
+   • Seleccionar Board: Arduino UNO
+   • Seleccionar Puerto COM
+   • Click en Upload (→)
+
+2️⃣  CONECTAR HARDWARE:
+   • Sensor DY50 VCC → Arduino 5V
+   • Sensor DY50 GND → Arduino GND
+   • Sensor DY50 TX  → Arduino D10
+   • Sensor DY50 RX  → Arduino D11
+   • Buzzer (+)     → Arduino D6 (opcional)
+   • Buzzer (-)     → Arduino GND
+
+3️⃣  EJECUTAR APLICACIÓN:
+   • Doble click en: SistemaAsistencia.exe
+   • Seleccionar puerto COM del Arduino
+   • Click "Conectar"
+   • ¡Listo para usar!
+
+═══════════════════════════════════════════════════════════════
+
+📚 DOCUMENTACIÓN COMPLETA:
+
+• README.md          - Instalación y configuración técnica
+• MANUAL_USUARIO.md  - Guía paso a paso para usuarios
+• DIAGRAMAS.md       - Diagramas de conexión eléctrica
+
+═══════════════════════════════════════════════════════════════
+
+🆘 SOLUCIÓN DE PROBLEMAS:
+
+❌ "Sensor no detectado"
+   → Verificar conexiones TX/RX
+   → Probar invertir: TX→D11, RX→D10
+
+❌ "Timeout esperando dedo"
+   → Presionar más firme
+   → Limpiar sensor con paño
+
+❌ "No aparece puerto COM"
+   → Verificar cable USB
+   → Instalar drivers CH340
+
+═══════════════════════════════════════════════════════════════
+
+📞 SOPORTE: ralvarengaz
+📅 Generado: 2025-10-18 16:56:17
+
+═══════════════════════════════════════════════════════════════
